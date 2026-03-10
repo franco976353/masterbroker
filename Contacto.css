@@ -1,0 +1,116 @@
+.contacto-section {
+    padding: 8rem 2rem;
+    position: relative;
+    z-index: 10;
+}
+
+.form-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contacto-form {
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+.form-group-row {
+    display: flex;
+    gap: 1.5rem;
+}
+
+label {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-main);
+    margin-left: 0.5rem;
+}
+
+.form-input {
+    width: 100%;
+    padding: 1.2rem;
+    background: rgba(15, 15, 20, 0.5);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--accent-metallic);
+    box-shadow: 0 0 15px rgba(77, 166, 255, 0.2);
+    background: rgba(15, 15, 20, 0.8);
+}
+
+.form-input::placeholder {
+    color: var(--text-muted);
+    opacity: 0.5;
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.submit-btn {
+    margin-top: 1rem;
+    padding: 1.2rem;
+    background: linear-gradient(135deg, var(--accent-electric), var(--accent-cyan));
+    color: var(--bg-primary);
+    border: none;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+    position: relative;
+    overflow: hidden;
+    transform-style: preserve-3d;
+    transition: all 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    box-shadow: 0 6px 0 rgb(0, 50, 153), 0 15px 25px rgba(0, 77, 230, 0.4);
+}
+
+.submit-btn:hover {
+    transform: translateY(2px);
+    box-shadow: 0 4px 0 rgb(0, 50, 153), 0 10px 20px rgba(0, 77, 230, 0.4);
+}
+
+.submit-btn:active {
+    transform: translateY(6px);
+    box-shadow: 0 0px 0 rgb(0, 50, 153), 0 5px 10px rgba(0, 77, 230, 0.4);
+}
+
+.submit-btn.submitting {
+    background: var(--text-muted);
+    box-shadow: 0 2px 0 #555;
+    transform: translateY(4px);
+    cursor: not-allowed;
+    color: var(--text-main);
+}
+
+@media (max-width: 600px) {
+    .form-group-row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .contacto-form {
+        padding: 2rem 1.5rem;
+    }
+}

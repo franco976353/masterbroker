@@ -1,0 +1,12 @@
+/* App specific rules if any, most go to index.css or modules */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+}
+
+.main-content {
+  flex: 1;
+}
